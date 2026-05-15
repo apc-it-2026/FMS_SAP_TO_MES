@@ -1,0 +1,54 @@
+	
+<soapenv_body>         
+    <row>
+		<suppliers_code>700</suppliers_code>
+		<suppliers_name>test1</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </row>
+	<row>
+		<suppliers_code>20</suppliers_code>
+		<suppliers_name>test2</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </row>
+	<row>
+		<suppliers_code>300</suppliers_code>
+		<suppliers_name>test3</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </row>		
+</soapenv_body>
+
+
+<NewDataSet>         
+    <Table1>
+		<suppliers_code>700</suppliers_code>
+		<suppliers_name>test1</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </Table1>
+	<Table1>
+		<suppliers_code>20</suppliers_code>
+		<suppliers_name>test2</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </Table1>
+	<Table1>
+		<suppliers_code>300</suppliers_code>
+		<suppliers_name>test3</suppliers_name>
+		<phone>123</phone>
+		<zip_code>1111</zip_code>
+		<address>apc1</address>		 
+    </Table1>		
+</NewDataSet>
+
+
+
+
+select ID,Suppliers_code,SUPPLIERS_NAME,ZIP_CODE,ADDRESS,PHONE from base003m where suppliers_name like 'test%'

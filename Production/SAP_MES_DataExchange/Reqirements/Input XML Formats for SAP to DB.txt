@@ -1,0 +1,795 @@
+   
+
+<![CDATA[]]>
+
+
+SyncMES003_MaterialCode
+-----------------------
+
+<soapenv_body>
+	<row>
+		<WERKS>7</WERKS>
+		<MATNR>test</MATNR>
+		<ZMAKT1>test</ZMAKT1>
+		<ZMAKT2>test</ZMAKT2>
+		<MEINS>test</MEINS>
+		<AUSME>test</AUSME>
+		<B_U>123456.777</B_U>
+		<MATKL>t</MATKL>
+		<ITEM_MAJORTYPE>test</ITEM_MAJORTYPE>
+		<ITEM_MIDDLETYPE>test</ITEM_MIDDLETYPE>
+		<ERSDA>2021-06-29</ERSDA>                      
+		<UNVAL_DATE>2021-06-29</UNVAL_DATE>		        	
+		<WKWY_ID>07</WKWY_ID>			
+		<ZVENDOR>test</ZVENDOR>
+		<ZCGFS>test</ZCGFS>
+		<STATUS>7</STATUS>
+		<GRT_DEPT>test</GRT_DEPT>
+		<GRT_USER>test</GRT_USER>
+		<LAST_USER>test</LAST_USER>
+		<LAST_DATE>2021-06-29</LAST_DATE>
+		<BRGEW>77.77</BRGEW>
+		<COLOR_NO>test123</COLOR_NO>
+		<COLOR_NAME>test</COLOR_NAME>
+		<ZFK>test</ZFK>
+		<INSERT_DATE>2021-06-29</INSERT_DATE>	   
+		<ZJLH>test</ZJLH>
+		<ATTYP>t</ATTYP>
+		<ZKHLH>test</ZKHLH>
+		<ZHD>test</ZHD>
+		<ZDD2>test</ZDD2>
+		<ZCZ>test</ZCZ>
+		<ZGG>test</ZGG>
+		<PARENT_ITEM_NO>test</PARENT_ITEM_NO>		
+		<XCHPF>AA</XCHPF>		
+	</row>
+</soapenv_body>
+
+
+SyncMES004_SupplierInfo
+----------------------------
+
+<soapenv_body>         
+    <row>
+		<LIFNR>400</LIFNR>
+		<NAME2>test1</NAME2>
+		<TELF1>123</TELF1>
+		<PSTLZ>1212</PSTLZ>
+		<ADRNR>123</ADRNR>
+		<ZTEXT>123</ZTEXT>
+	</row>
+</soapenv_body>
+
+
+SyncMES005_ArticleInfo
+-----------------------
+
+<soapenv_body>         
+    <row>
+		<MATNR>700</MATNR>
+		<ZMAKT1>test1</ZMAKT1>
+		<ZMAKT2>123</ZMAKT2>
+		<ZMAKT5>123</ZMAKT5>
+		<ZCOLOR>123</ZCOLOR>
+		<MATERIAL_WAY>123</MATERIAL_WAY>
+		<MEINS>123</MEINS>
+		<ZXB>123</ZXB>
+		<ZXL>123</ZXL>
+		<ZTZ>123</ZTZ>
+		<ZDD>123</ZDD>
+		<ZZT>1</ZZT>
+		<GRT_DEPT>1</GRT_DEPT>
+		<ERNAM>123</ERNAM>
+		<AENAM>123</AENAM>
+		<LAEDA>2021-06-29</LAEDA>
+		<ZXT>123</ZXT>
+		<ZDD2>123</ZDD2>
+		<UNIT_WEIGHT>123</UNIT_WEIGHT>
+		<ZLX>123</ZLX> 
+		<ZJJ>123</ZJJ>
+		<ZYF>123</ZYF>
+		<ZXDD>123</ZXDD>
+		<ZXXM>123</ZXXM>		
+		<AD_ITEM_NO>test123</AD_ITEM_NO>
+		<ZDNZC>1</ZDNZC>
+		<ZXXT>2</ZXXT>
+		<ZHHZX>3</ZHHZX>		
+    </row>
+</soapenv_body>
+
+
+SyncMES006_ModelInfo
+-----------------------
+
+<soapenv_body>         
+    <row>
+		<MATNR>700</MATNR>
+		<ZMAKT1>test1</ZMAKT1>
+		<ZMAKT2>123</ZMAKT2>
+		<ZMAKT5>123</ZMAKT5>
+		<SIZE_TYPE>123</SIZE_TYPE>
+		<ZJBM>123</ZJBM>
+		<ZZT>0</ZZT>
+		<GRT_DEPT>testDept</GRT_DEPT>
+		<ERNAM>123</ERNAM>
+		<AENAM>123</AENAM>
+		<LAEDA>2021-06-29</LAEDA>
+		<ERSDA>2021-06-29</ERSDA>
+    </row>
+</soapenv_body>
+
+
+SyncMES007_WorkCenter
+----------------------
+
+<soapenv_body>         
+    <row>
+		<WERKS>700</WERKS>
+		<ARBPL>test1</ARBPL>
+		<VERAN>123</VERAN>
+		<KTSCH>123</KTSCH>
+		<KOSTL>123</KOSTL>
+		<UNAME>testname</UNAME>
+		<CREATEDATE>2021-07-15</CREATEDATE>    
+		<CREATETIME>11:08</CREATETIME>
+		<PRODUCTIONLINE_NAME>test</PRODUCTIONLINE_NAME>		
+    </row>
+</soapenv_body>
+
+
+SyncMES008_ProcessDetail
+-----------------------
+
+<soapenv_body>         
+    <row>
+		<VLSCH>700</VLSCH>
+		<TXT>test1</TXT>
+		<PROCEDURE_DESCRIPTION>test</PROCEDURE_DESCRIPTION>		
+    </row>
+</soapenv_body>
+
+SyncMES009_Component
+----------------------------
+
+<soapenv_body>         
+    <row>
+		<ZEZPNO>400</ZEZPNO>
+		<ZPTNM>test1</ZPTNM>
+		<ZPTNME>123</ZPTNME>
+		<ZROUT>1212</ZROUT>
+		<ZERNAM>123</ZERNAM>
+		<ZLTNAM>123</ZLTNAM>
+		<ZLTDAT>2021-07-01</ZLTDAT>
+		<ZRESDAT>2021-07-01</ZRESDAT>
+	</row>
+</soapenv_body>
+
+
+
+SyncMES010_BOM_master_data
+----------------------------
+
+
+<soapenv_body>         
+    <row>
+		<ORG_ID>700</ORG_ID>
+		<BOM_VER>7</BOM_VER>
+		<PROD_NO>GZ3416</PROD_NO>
+		<MATERIAL_NO>123</MATERIAL_NO>
+		<STAGE>1212</STAGE>
+		<STATUS>7</STATUS>
+		<GRT_USER>test</GRT_USER>
+		<LAST_USER>test123</LAST_USER>
+		<LAST_DATE>2021-07-01</LAST_DATE>    
+		<INSERT_DATE>2021-07-01</INSERT_DATE>  
+		<BOM_NO>test123</BOM_NO>
+		
+		<BOM_ALT>test</BOM_ALT>
+		<SUBMATERIAL_NO>test123</SUBMATERIAL_NO>
+		<PART_NO>test123</PART_NO>
+		<ITEM_SEQ>test123</ITEM_SEQ>
+		<BOM_SEQ>7</BOM_SEQ>
+		<ROUT_NO>test123</ROUT_NO>
+		<BOM_UNIT>test</BOM_UNIT>
+		<LOSS>1</LOSS>
+		<UNIT_QTY>1</UNIT_QTY>
+	</row>
+</soapenv_body>
+
+
+
+SyncMES011_TreatmentRouteMaster
+-------------------------------
+
+<soapenv_body>         
+    <row>
+		<ORG_ID>700</ORG_ID>
+		<VERSION_M>z</VERSION_M>
+		<STATUS>Test</STATUS>
+		<GRT_USER>Test</GRT_USER>	
+		<GRT_DATE>2021-07-01</GRT_DATE> 
+	    <LAST_USER>Test</LAST_USER>	
+		<LAST_DATE>2021-07-01</LAST_DATE> 
+		<MATERIALS_NO>test</MATERIALS_NO>
+		<UDF01>Test</UDF01>
+		
+		<ROUTE_NO_T>test</ROUTE_NO_T>
+		<VERSION_T>z</VERSION_T>
+		<PROSS_NO>Test</PROSS_NO>
+        <PROSS_NAME>Test</PROSS_NAME>		
+		<SORT_T>123</SORT_T>
+		<SUN_PROSS_NO/>
+		<LEAD_DATE>24</LEAD_DATE>
+		<CONTROL_NO>ok</CONTROL_NO>
+		<WORK_HOUSER>test</WORK_HOUSER>
+		<WORKHOUSE_UNITS>test</WORKHOUSE_UNITS>
+		<DESCRIPTION >Test</DESCRIPTION >
+		<NEXT_PROSS>test</NEXT_PROSS>	
+		
+	    <ROUTE_NO_I>test</ROUTE_NO_I>
+		<VERSION_I>z</VERSION_I>
+		<SORT_I>123</SORT_I>
+		<SUBPROCESS_NO/>
+		<BOM_NO>test</BOM_NO>		
+		<BOM_VER>test</BOM_VER>		
+		<BOM_CODE>test</BOM_CODE>		
+	</row>
+</soapenv_body>
+
+
+
+
+SyncMES012_Sales_order_information_SAP_transfer_MES
+----------------------------------------------------
+
+<body>
+
+<head>
+<row>
+<VKORG>1000</VKORG>
+<VBELN>1000000019</VBELN>
+<ZZLH/>
+<ZSE_VER>001</ZSE_VER>
+<AUART>ZOR1</AUART>
+<ZSE_MARK>2</ZSE_MARK>
+<KUNNR>516333</KUNNR>
+<KUNNR2>516333</KUNNR2>
+<KUNNR3>516333</KUNNR3>
+<BSTNK>1</BSTNK>
+<ERDAT>20210525</ERDAT>
+<ZPROD_TYPE>1</ZPROD_TYPE>
+<ZTERM>M000</ZTERM>
+<TRATY/>
+<STRAS/>
+<ZNOTE/>
+<GBSTK>7</GBSTK>
+<DEPARTMENT>SAP</DEPARTMENT>
+<ERNAM>APE_4</ERNAM>
+<ZLAST_USER>test</ZLAST_USER>
+<ZUDATE>2021-07-19</ZUDATE>
+<ZSE_MON/>
+</row>
+</head> 
+
+<item_main>
+<row>
+<VKORG>1000</VKORG>
+<ZZLH>test</ZZLH>
+<VBELN>1000000019</VBELN>
+<POSNR>000010</POSNR>
+<ZSE_VER>001</ZSE_VER>
+<ZSE_MARK>2</ZSE_MARK>
+<ZMATNR>GZ3416</ZMATNR>
+<MATNR>GZ3416</MATNR>
+<ZPACK_TYPE/>
+<KWMENG>200.000 </KWMENG>
+<ZCRD>2021-07-19</ZCRD>
+<ZPSDD>2021-07-19</ZPSDD>
+<ZPODD>2021-07-19</ZPODD>
+<ZSTATUS>7</ZSTATUS>
+<ABGRU/>
+<ZSTD_D/>
+<ZCLIENTN/>
+<ZUDATE/>
+<ZYG_QTY>123</ZYG_QTY>
+<ZORDER_LEVEL>PRD</ZORDER_LEVEL>
+<ZCOL9>test</ZCOL9>
+<ZCOL10>test</ZCOL10>
+<ERDAT/>
+<ZLD_QTY>0.000000</ZLD_QTY>
+<ZHOLD_OUT/>
+<ZRTC>2021-07-19</ZRTC>
+<ZLPD>2021-07-19</ZLPD>
+<ZLT>90</ZLT>
+<VRKME>PR</VRKME>
+<ZSP_QTY>0.0000</ZSP_QTY>
+<ZFACTORY/>
+</row>
+</item_main> 
+
+<item_detail>
+<row>
+<VKORG>1000</VKORG>
+<VBELN>1000000019</VBELN>
+<ZZLH>test</ZZLH>
+<POSNR>000012</POSNR>
+<WRF_CHARSTC2>11</WRF_CHARSTC2>
+<ZCR_SIZE/>
+<SRTPO>00017</SRTPO>
+<KWMENG>100.000 </KWMENG>
+<NETPR>100.00 </NETPR>
+<ERDAT>2021-07-19</ERDAT>
+<ZUDATE>2021-07-19</ZUDATE>
+<ZUPC/>
+<MATNR>GZ3416002</MATNR>
+<ZMATNR>GZ3416</ZMATNR>
+</row>
+</item_detail>
+
+</body>
+
+
+SyncMES013_ProductionOrderBasicInformation
+------------------------------------------
+
+<soapenv_body>         
+    <row>
+		<ORG>700</ORG>		
+		<PRODUCTION_ORDER>test</PRODUCTION_ORDER>		
+		<UDF01>test</UDF01>		
+		<MATERIAL_NO>test</MATERIAL_NO>		
+		<UDF02>test</UDF02>		
+		<MATERIAL_SPECIFICATIONS>test</MATERIAL_SPECIFICATIONS>		
+		<DATE_START_PLAN>2021-07-13</DATE_START_PLAN>		
+		<DATE_FINISH_PLAN>2021-07-13</DATE_FINISH_PLAN>		
+		<ORDER_TYPE>test</ORDER_TYPE>		
+		<SALES_ORDER>test</SALES_ORDER>		
+		<SALES_SEQ>test</SALES_SEQ>		
+		<UDF03>test</UDF03>		
+		<UDF10>test</UDF10>		
+		<PRINT1>test</PRINT1>		
+		<UDF05>test</UDF05>		
+		<QTY>700</QTY>		
+		<UNIT>700</UNIT>		
+		<UDF06>test</UDF06>		
+		<UDF07>test</UDF07>		
+		<UDF08>test</UDF08>		
+		<UDF09>test</UDF09>		
+		<DOSUREBY>test</DOSUREBY>		
+		<DOSUREDATETIME>2021-07-13</DOSUREDATETIME>		
+		<UDF04>test</UDF04>		
+		<STATUS>7</STATUS>	
+
+        <ID>7</ID>
+		<SUB_PRODUCTION_ORDER>test</SUB_PRODUCTION_ORDER>
+		<MAIN_PRODUCTION_ORDER>test</MAIN_PRODUCTION_ORDER>
+		<CUTTING_DEPT>test</CUTTING_DEPT>
+		<STICKING_DEPT>test</STICKING_DEPT>
+					
+		<PLAN_SEQ>test</PLAN_SEQ>
+		<ART_NO>test</ART_NO>
+		<SALE_ORDER>test</SALE_ORDER>
+		<QTY_S>123.12</QTY_S>
+		<MOLD_NO>test</MOLD_NO>
+		<CR_REQDATE>2021-07-15</CR_REQDATE>
+	</row>
+</soapenv_body>
+
+
+SyncMES013_ProductionOrderBOMInformation
+-----------------------------------------
+
+<soapenv_body>         
+    <row>
+		<PRODUCTION_ORDER>test</PRODUCTION_ORDER>		
+		<ORDERBOM_CODE>test</ORDERBOM_CODE>		
+		<ORDERBOM_LINENO>test</ORDERBOM_LINENO>		
+		<MATERIAL_NO2>test</MATERIAL_NO2>		
+		<ORG>test</ORG>		
+		<UDF01>test</UDF01>		
+		<UDF02>test</UDF02>		
+		<UDF03>test</UDF03>		
+		<QTY>7</QTY>		
+		<UDF04>test</UDF04>		
+		<UDF05>test</UDF05>		
+		<ISDELETE>test</ISDELETE>		
+	</row>
+</soapenv_body>
+
+
+
+
+SyncMES013_ProductionOrderProcessRouteInformation
+-------------------------------------------------
+
+<soapenv_body>         
+    <row>
+		<PRODUCTION_ORDER>test</PRODUCTION_ORDER>				
+		<SORTING>Aa123</SORTING>				
+		<UDF04/>				
+		<PROCEDURE_NO>test</PROCEDURE_NO>				
+		<PROCEDURE_NAME>test</PROCEDURE_NAME>				
+		<UDF05>test</UDF05>				
+		<PROCEDURE_DESCRIPTION>test</PROCEDURE_DESCRIPTION>				
+		<WORK_CENTER>test</WORK_CENTER>				
+		<UDF01>7</UDF01>				
+		<UDF02>test</UDF02>				
+		<ORG>test</ORG>				
+		<CREATEBY>test</CREATEBY>				
+		<CREATEDATE>2021-07-13</CREATEDATE>							
+		<CREATETIME>12:33</CREATETIME>								
+		<MODIFYBY>test</MODIFYBY>								
+		<MODIFYDATE>2021-07-13</MODIFYDATE>		
+		<MODIFYTIME>12:33</MODIFYTIME>		
+		<DELETEBY>test</DELETEBY>		
+		<DELETEDATE>2021-07-13</DELETEDATE>		
+		<DELETETIME>12:33</DELETETIME>		
+		<ISDELETE>Y</ISDELETE>		
+		<UDF03>test</UDF03>	
+						
+		<SORTING_P>test1</SORTING_P>		
+		<SUB_PROCEDURE/>		
+		<SEQUENCE>test3</SEQUENCE>		
+		<BOM_NO>test4</BOM_NO>		
+		<DELETE_SEQ>test5</DELETE_SEQ>		
+	</row>
+</soapenv_body>
+
+
+
+
+
+SyncMES014_ProcessOutsource
+----------------------------
+
+<soapenv_body>         
+    <row>
+		<WERKS_M>700</WERKS_M>
+		<EBELN_M>test1</EBELN_M>
+		<LIFNR>123</LIFNR>
+		<BEDAT>2021-06-30</BEDAT>
+		<BSART>123</BSART>
+		<PEINH>123</PEINH>		
+		<REMARK>test</REMARK>					
+		<SUBMI>123</SUBMI>
+		<AEDAT_M_1>2021-06-30</AEDAT_M_1>
+		<AEDAT_M_2>2021-06-30</AEDAT_M_2>
+		<INTERFACE_NO>123</INTERFACE_NO>
+		
+		<EBELN_I>test123</EBELN_I>
+		<EBELP>123</EBELP>
+		<WERKS_I>700</WERKS_I>		
+		<LGORT>1</LGORT>
+		<MATNR>1</MATNR>
+		<TXZ01>1</TXZ01>
+		<LMEIN>1</LMEIN>
+		<MENGE>1</MENGE>
+		<ZDSHSL>1</ZDSHSL>			
+		<ZKFJDMS>1</ZKFJDMS>
+		<ZBW>1</ZBW>
+		<ATTPY>2</ATTPY>
+		<EINDT>2021-06-30</EINDT>		
+		<ZWB>2021-06-29</ZWB>
+		<REPOS>23</REPOS>
+		<AEDAT_I_1>2021-06-30</AEDAT_I_1>
+		<AEDAT_I_2>2021-06-30</AEDAT_I_2>			
+		<VBELN>123</VBELN>
+		<AUFNR>123</AUFNR>
+		<VORNR>123</VORNR>		
+    </row>
+</soapenv_body>
+
+
+
+SyncMES015_016_027_028_PurchaseWH
+---------------------------------
+
+<soapenv_body>         
+    <row>
+		<EKPO_WERKS_1>700</EKPO_WERKS_1>
+		<EKKO_EBELN>321</EKKO_EBELN>
+		<EKKO_LIFNR>123</EKKO_LIFNR>
+		<EKKO_BEDAT>2021-06-30</EKKO_BEDAT>
+		<EKKO_BSART>123</EKKO_BSART>
+		<EKPO_PEINH>123</EKPO_PEINH>
+		<REMARK>123</REMARK>		
+		
+		<EKKO_SUBMI>123</EKKO_SUBMI>
+		<EKKO_AEDAT>2021-06-30</EKKO_AEDAT>
+		<EKPO_AEDAT>2021-06-30</EKPO_AEDAT>
+		<INTERFACE_NO>123</INTERFACE_NO>
+		
+		<EKPO_EBELN>43</EKPO_EBELN>
+		<EKPO_EBELP>21</EKPO_EBELP>
+		<EKPO_WERKS_2>200</EKPO_WERKS_2>		
+		<EKPO_LGORT>1</EKPO_LGORT>
+		<EKPO_MATNR>1</EKPO_MATNR>
+		<EKPO_TXZ01>1</EKPO_TXZ01>
+		<EKPO_LMEIN>1</EKPO_LMEIN>
+		<EKPO_MENGE>1</EKPO_MENGE>
+		<EKPO_ZDSHSL>1</EKPO_ZDSHSL>		
+		<RCPT_QTY>1</RCPT_QTY>		
+		<RETURN_QTY>1</RETURN_QTY>		
+				
+		<ZTMM001_ZKFJDMS>1</ZTMM001_ZKFJDMS>
+		<ZMARA_ZBW>1</ZMARA_ZBW>
+		<mara_ATTPY>2</mara_ATTPY>
+		<EKET_EINDT>2021-06-30</EKET_EINDT>
+		
+		<EKPO_ZWB>2021-06-29</EKPO_ZWB>
+		<EKPO_REPOS>23</EKPO_REPOS>
+		
+		
+		<EKPO_IS_MTO>Y</EKPO_IS_MTO>
+		<EKKN_VBELN>123</EKKN_VBELN>
+		
+		
+		<ZTEKET_EBELN>13</ZTEKET_EBELN>
+		<ZTEKET_EBELP>15</ZTEKET_EBELP>
+		<ZTEKET_ETENR>64</ZTEKET_ETENR>
+		<ZTEKET_MATNR>123</ZTEKET_MATNR>
+		<ZTEKET_ZMATNR>123</ZTEKET_ZMATNR>
+		<ZTEKET_VBELN>123</ZTEKET_VBELN>
+		<ZTEKET_MENGE>123</ZTEKET_MENGE>
+		
+		
+    </row>
+</soapenv_body>
+
+
+SyncMES019_Warehouse
+---------------------
+
+<soapenv_body>         
+    <row>
+		<WERKS>700</WERKS>
+		<LGORT>test1</LGORT>
+		<LGOBE>123</LGOBE>
+		<WMS_WAREHOUSE>A</WMS_WAREHOUSE>
+		<DEFAULT_STORAGE>A</DEFAULT_STORAGE>
+		<WIP>A</WIP>
+		<STATUS>7</STATUS>
+		<CREATEBY>test</CREATEBY>
+		<CREATETIME>2021-07-15 12:11:00</CREATETIME>  
+		<MODIFYBY>TEST</MODIFYBY>
+		<MODIFYTIME>2021-07-15 12:11:00</MODIFYTIME>			
+    </row>
+</soapenv_body>
+
+
+
+SyncMES021_PackingInformation
+-------------------------------
+
+<soapenv_body>         
+    <row>
+		<ORG_ID_M>700</ORG_ID_M>						
+		<SE_ID_M>test</SE_ID_M>						
+		<WORKORDER_NO_M>test</WORKORDER_NO_M>						
+		<PACK_SEQ_M>1234</PACK_SEQ_M>						
+		<SE_SEQ_M>12</SE_SEQ_M>						
+		<SIZERUN_M>test</SIZERUN_M>						
+		<CTNS_M>1234</CTNS_M>						
+		<CTN_PAIRS_M>123</CTN_PAIRS_M>						
+		<PAIRS_M>123</PAIRS_M>						
+		<NW_M>1234.77</NW_M>						
+		<GW_M>1234.77</GW_M>						
+		<BEGIN_NO_M>12345</BEGIN_NO_M>						
+		<END_NO_M>12345</END_NO_M>						
+		<STATUS_M>0</STATUS_M>	
+		
+		<ORG_ID_D>700</ORG_ID_D>
+		<SE_ID_D>test</SE_ID_D>
+		<WORKORDER_NO_D>test</WORKORDER_NO_D>
+		<SE_SEQ_D>12</SE_SEQ_D>
+		<PACK_SEQ_D>1234</PACK_SEQ_D>
+		<ITEM_SEQ_D>12</ITEM_SEQ_D>						
+		<SIZE_NO_D>test123</SIZE_NO_D>						
+		<SIZE_SEQ_D>123</SIZE_SEQ_D>
+		<PAIRS_D>123</PAIRS_D>		
+		<INSERT_DATE_D>2021-07-14</INSERT_DATE_D>					
+		<LAST_DATE_D>2021-07-14</LAST_DATE_D>						
+		<ITEM_NO_D>test123</ITEM_NO_D>						
+		<PARENT_ITEM_D>test123</PARENT_ITEM_D>						
+    </row>
+</soapenv_body>
+
+
+
+
+SyncMES022_025_ShippingNotice
+------------------------------
+<soapenv_body>         
+    <row>
+		<BSTNK>test</BSTNK>
+		<VBELN_V>test</VBELN_V>
+		<ZZLH>test</ZZLH>
+		<VBELN_L>chk1</VBELN_L>
+		<LFART>V</LFART>		
+		<ERDAT>2021-07-01</ERDAT>
+		<AEDAT>2021-07-01</AEDAT>
+		<WADAT>2021-07-01</WADAT>
+		<STATUS>7</STATUS>	
+		
+		<VBELN_P>chk1</VBELN_P>
+		<POSNR>test</POSNR>
+		<WERKS>test</WERKS>
+		<LGORT>test</LGORT>
+		<MATNR>test</MATNR>
+		<LFIMG>123.07</LFIMG>
+		<KWMENG>123.07</KWMENG>			
+    </row>
+</soapenv_body>
+
+
+SyncMES023_MES024_MES026
+----------------------------
+<soapenv_body>         
+    <row>
+		<PICK_NO_M>test</PICK_NO_M>
+		<ORG_ID>test</ORG_ID>
+		<STOC_NO>test</STOC_NO>
+		<PICK_TYPE>test</PICK_TYPE>
+		<DEPT_NO>test</DEPT_NO>
+		<COST_CENTER>test</COST_CENTER>
+		<TRANS_TYPE>test</TRANS_TYPE>
+		<REQ_DATE>2021-07-02</REQ_DATE>
+		<REMARK>test</REMARK>		
+		<STATUS>7</STATUS>
+		<VEND_NO>test</VEND_NO>
+		<INSERT_USER>test</INSERT_USER>
+		<INSERT_DATE_M>2021-07-02</INSERT_DATE_M>
+		<LAST_DATE_M>2021-07-02</LAST_DATE_M>
+		<ORDER_NO>test</ORDER_NO>
+		<INTERFACE_NO>100</INTERFACE_NO>
+		
+		<PICK_NO_D>100</PICK_NO_D>				
+		<PICK_SEQ>100</PICK_SEQ>				
+		<RESERVED_NO>100</RESERVED_NO>				
+		<RESERVED_SEQ>100</RESERVED_SEQ>				
+		<TRANS_REASON>100</TRANS_REASON>				
+		<ITEM_NO>100</ITEM_NO>				
+		<REQ_QTY>100</REQ_QTY>								
+		<ALLOW_QTY>100</ALLOW_QTY>				
+		<FINISH_QTY>100</FINISH_QTY>				
+		<NOTE>100</NOTE>				
+		<INSERT_DATE_D>2021-07-02</INSERT_DATE_D>				
+		<LAST_DATE_D>2021-07-02</LAST_DATE_D>				
+    </row>
+</soapenv_body>
+
+
+
+SyncMES046_WarehouseTransferManagement
+---------------------------------------
+
+<soapenv_body>         
+    <row>
+		<RSNUM>400</RSNUM>	
+		<BDTER>2021-07-01</BDTER>
+	    <UMWRK>Test</UMWRK>	
+		<UMLGO>test</UMLGO>
+		<WERKS>test</WERKS>
+		<LGORT>Test</LGORT>
+		
+		<RSPOS>123</RSPOS>
+		<MATNR>Test</MATNR>
+        <MEINS>Test</MEINS>		
+		<CHARG>Test</CHARG>
+		<BDMNG>123.00/BDMNG>
+	</row>
+</soapenv_body>
+
+
+
+
+SyncMES048_WarehouseTransferManagement
+---------------------------------------
+
+<soapenv_body>         
+    <row>
+		<WERKS>Test</WERKS>	
+		<LGORT>Test</LGORT>
+	    <MATNR>Test</MATNR>	
+		<ZKCFL>test</ZKCFL>
+		<ZYLL>test</ZYLL>
+		<ZZSFL>Test</ZZSFL>		
+		<ZZDFL>11</ZZDFL>
+	   <LOCATION_CODE>Test</LOCATION_CODE>
+	   <PACKING_QTY>123</PACKING_QTY>
+	</row>
+</soapenv_body>
+
+
+
+
+
+SyncMES049
+-----------
+
+<soapenv_body>         
+    <row>
+		<VOUCHER_NO>Test</VOUCHER_NO>	
+		<TRANS_TYPE>Test</TRANS_TYPE>
+	    <SAP_YEAR>Test</SAP_YEAR>	
+		<SAP_DELIVERY_NO>test</SAP_DELIVERY_NO>
+		<SAP_MESSAGE>test</SAP_MESSAGE>
+		<SAP_STATUS>Test</SAP_STATUS>				
+	</row>
+</soapenv_body>
+
+
+
+SyncMES050
+-----------
+
+<soapenv_body>         
+    <row>
+		<VOUCHER_NO>Test</VOUCHER_NO>			
+	    <SAP_YEAR>Test</SAP_YEAR>	
+		<SAP_DELIVERY_NO>test</SAP_DELIVERY_NO>
+		<SAP_MESSAGE>test</SAP_MESSAGE>
+		<SAP_STATUS>Test</SAP_STATUS>				
+	</row>
+</soapenv_body>
+
+
+
+
+SyncMES051_ProcessOutsource
+----------------------------
+
+<soapenv_body>         
+    <row>
+		<WERKS_M>700</WERKS_M>
+		<EBELN_M>test1</EBELN_M>
+		<LIFNR>123</LIFNR>
+		<BEDAT>2021-06-30</BEDAT>
+		<BSART>123</BSART>
+		<PEINH>123</PEINH>		
+		<STATUS_M>7</STATUS_M>		
+		<REMARK>test</REMARK>					
+		<SUBMI>123</SUBMI>
+		<AEDAT_M_1>2021-06-30</AEDAT_M_1>
+		<AEDAT_M_2>2021-06-30</AEDAT_M_2>
+		<INTERFACE_NO>123</INTERFACE_NO>
+		
+		<EBELN_I>test123</EBELN_I>
+		<EBELP>123</EBELP>
+		<WERKS_I>700</WERKS_I>		
+		<LGORT>1</LGORT>
+		<MATNR>1</MATNR>
+		<TXZ01>1</TXZ01>
+		<LMEIN>1</LMEIN>
+		<MENGE>1</MENGE>
+		<ZDSHSL>1</ZDSHSL>			
+		<ZKFJDMS>1</ZKFJDMS>
+		<ZBW>1</ZBW>
+		<ATTPY>2</ATTPY>
+		<EINDT>2021-06-30</EINDT>
+        <STATUS_I>7</STATUS_I>		
+		<ZWB>2021-06-29</ZWB>
+		<REPOS>23</REPOS>
+		<AEDAT_I_1>2021-06-30</AEDAT_I_1>
+		<AEDAT_I_2>2021-06-30</AEDAT_I_2>			
+		<VBELN>123</VBELN>
+		<AUFNR>123</AUFNR>
+		<VORNR>123</VORNR>		
+    </row>
+</soapenv_body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
